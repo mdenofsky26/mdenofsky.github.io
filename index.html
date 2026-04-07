@@ -1,14 +1,162 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
-    <style>
-        body { font-family: Arial; padding: 40px; }
-        h1 { color: #0066cc; }
-    </style>
+  <meta charset="utf-8">
+  <title>Marida Denofsky — Health Scientist Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Marida Denofsky, Health Scientist based in Atlanta, GA. Public health, epidemiology, program evaluation, data visualization.">
+  https://fonts.googleapis.com
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+g: #ffffff;
+      --text: #1a1a1a;
+      --muted: #5f6a7d;
+      --brand: #0a84ff; /* Accessible blue */
+      --card: #f7f9fc;
+      --border: #e6eaf0;
+      --link: #0a84ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .nav {
+      max-width: 1100px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav a { color: var(--text); text-decoration: none; font-weight: 600; }
+    .nav .links a { margin-left: 16px; color: var(--muted); }
+    .hero {
+      max-width: 1100px; margin: 40px auto; padding: 0 20px;
+      display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px;
+    }
+    .hero h1 { font-size: 2.2rem; margin: 0 0 10px; }
+    .hero p { color: var(--muted); margin: 0 0 14px; }
+    .badge { display: inline-block; background: var(--card); border: 1px solid var(--border);
+      padding: 6px 10px; border-radius: 8px; margin-right: 8px; margin-top: 8px; font-size: 0.9rem; }
+    .cta { margin-top: 18px; }
+    .cta a {
+      display: inline-block; background: var(--brand); color: #fff; padding: 10px 14px;
+      border-radius: 10px; text-decoration: none; font-weight: 600;
+    }
+    .section {
+      max-width: 1100px; margin: 40px auto; padding: 0 20px;
+    }
+    .section h2 { font-size: 1.6rem; margin-bottom: 14px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .list li { margin-bottom: 6px; }
+    footer {
+      margin-top: 60px; border-top: 1px solid var(--border); background: #fff;
+    }
+    .footer-inner { max-width: 1100px; margin: 0 auto; padding: 20px; color: var(--muted); font-size: 0.95rem; }
+    img.responsive { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
-    <h1>Welcome to My Portfolio</h1>
-    <p>Hello! My name is Marida Denfosky. This is my professional portfolio.</p>
+  <header>
+    <div class="nav" role="navigation" aria-label="Main">
+      #<strong>Marida Denofsky</strong></a>
+      <div class="links">
+        #aboutAbout</a>
+        #projectsProjects</a>
+        #publicationsPublications</a>
+        #contactContact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="intro-title">
+      <div>
+        <h1 id="intro-title">Health Scientist — Public Health | Surveillance | Evaluation</h1>
+        <p>Based in Atlanta, GA. I design and evaluate public health programs, develop data‑driven insights, and translate evidence into action.</p>
+        <div>
+          <span class="badge">Epidemiology</span>
+          <span class="badge">Program Evaluation</span>
+          <span class="badge">Data Visualization</span>
+          <span class="badge">Stakeholder Engagement</span>
+        </div>
+        <div class="cta">
+          #contactGet in touch</a>
+        </div>
+      </div>
+      <div>
+        <!-- Replace with a professional headshot -->
+        <img class="responsive" src="assets/headshot.jpg" alt="Professional headshot of Marida Denofsky">
+lledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>
+        I’m a Health Scientist with experience across surveillance systems, program monitoring, and evaluation. I partner with multidisciplinary teams to strengthen data quality, visualize trends, and communicate findings to decision‑makers. Tools I use include Excel/Power BI, R, and Python; methods include mixed‑methods evaluation, KPI design, and evidence synthesis.
+      </p>
+      <ul class="list">
+        <li><strong>Focus areas:</strong> Infectious disease, preparedness, health equity, data quality.</li>
+        <li><strong>Skills:</strong> Study design, metrics & dashboards, stakeholder facilitation, SOPs, training.</li>
+        <li><strong>Selected outcomes:</strong> Reduced reporting lag, improved data completeness, and actionable dashboards for program leaders.</li>
+      </ul>
+      <p style="font-size:0.95rem;color:#5f6a7d;">
+        <em>Personal portfolio. Opinions are my own and do not represent any agency.</em>
+      </p>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Surveillance Data Quality Review</h3>
+          <p>Designed validation checks and data pipeline improvements to enhance completeness and timeliness across reporting sites.</p>
+        </article>
+        <article class="card">
+          <h3>Program Evaluation Framework</h3>
+          <p>Developed theory of change, KPIs, and learning agenda; delivered executive‑level dashboard and guidance materials.</p>
+        </article>
+        <article class="card">
+          <h3>Outbreak Reporting Dashboard</h3>
+          <p>Interactive visualization (Power BI) to monitor outbreaks by geography, time, and severity; trained staff and documented SOPs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="pubs-title">
+      <h2 id="pubs-title">Publications & Presentations</h2>
+      <ul class="list">
+        <li>Author/Co‑author — Title of paper/report, Journal/Conference, Year.</li>
+        <li>Presenter — Topic, Conference, Year.</li>
+        <li>Technical guidance — Title, Agency, Year.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a> • LinkedIn: <a href="https://www.linkedin.com/in/your-profile">your-profile</a></p>
+ky_Resume.pdfDownload Resume (PDF)</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      © <span id="year"></span> Marida Denofsky — All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
